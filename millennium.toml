@@ -1,0 +1,12 @@
+[plugin]
+id = "xen.freeze-frame"
+name = "Freeze Frame"
+version = "0.1.0"
+author = "Xen"
+description = "Freezes animated library artwork while a game is running."
+
+[frontend]
+entry = "frontend/index.tsx"
+
+[compiler]
+output_path = "auto"
